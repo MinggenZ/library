@@ -1,0 +1,118 @@
+.book-cover {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-bg-muted);
+  border: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.book-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.book-cover-list {
+  width: 74px;
+  height: 110px;
+  aspect-ratio: auto;
+}
+
+.book-cover-modal {
+  width: 210px;
+  aspect-ratio: 2 / 3;
+  box-shadow: var(--shadow-md);
+}
+
+/* Giao diện bìa thay thế */
+.book-cover-fallback {
+  background: linear-gradient(145deg, var(--cover-bg), #23201e);
+  color: #fffaf0;
+  display: flex;
+  padding: 12px 12px 12px 18px;
+}
+
+.fallback-spine {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 9px;
+  background: rgba(0, 0, 0, 0.25);
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.fallback-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  border: 1px solid rgba(255, 250, 240, 0.25);
+  border-radius: 4px;
+  padding: 10px 8px;
+  gap: 8px;
+}
+
+.fallback-ornament {
+  color: var(--cover-accent);
+  font-size: 0.9rem;
+}
+
+.fallback-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.fallback-divider {
+  width: 28px;
+  height: 1px;
+  background-color: var(--cover-accent);
+  opacity: 0.7;
+}
+
+.fallback-author {
+  font-size: 0.75rem;
+  color: rgba(255, 250, 240, 0.85);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.book-cover-list .fallback-content {
+  padding: 4px;
+  gap: 3px;
+}
+
+.book-cover-list .fallback-ornament,
+.book-cover-list .fallback-divider {
+  display: none;
+}
+
+.book-cover-list .fallback-title {
+  font-size: 0.65rem;
+  -webkit-line-clamp: 3;
+}
+
+.book-cover-list .fallback-author {
+  font-size: 0.56rem;
+  -webkit-line-clamp: 1;
+}
+
+@media (max-width: 600px) {
+  .book-cover-modal {
+    width: 150px;
+  }
+}

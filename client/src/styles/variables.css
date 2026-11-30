@@ -1,0 +1,73 @@
+/* Định nghĩa toàn bộ bảng màu, font chữ, khoảng cách, bo góc và đổ bóng tại một nơi duy nhất */
+:root {
+  /* Bảng màu thư viện ấm áp */
+  --color-bg-page: #f7f3eb;
+  --color-bg-surface: #fffdf9;
+  --color-bg-muted: #efe9dc;
+  --color-bg-hover: #f3ede1;
+
+  /* Màu nhấn xanh rêu & nâu gỗ */
+  --color-primary: #3a5a40;
+  --color-primary-hover: #2d4732;
+  --color-primary-soft: #e6efe7;
+  --color-accent: #8b5e3c;
+  --color-accent-soft: #f5ebe1;
+
+  /* Màu chữ */
+  --color-text-main: #2b2927;
+  --color-text-secondary: #5f584f;
+  --color-text-muted: #8a8175;
+  --color-text-inverse: #fffdf9;
+
+  /* Màu viền & trạng thái */
+  --color-border: #e3dacb;
+  --color-border-strong: #cfc3af;
+  --color-star: #d4942a;
+  --color-star-empty: #ddd4c6;
+
+  /* Trạng thái đọc */
+  --color-status-read-bg: #e4efe6;
+  --color-status-read-text: #285233;
+  --color-status-reading-bg: #fdf0db;
+  --color-status-reading-text: #8c5a14;
+  --color-status-unread-bg: #ede8df;
+  --color-status-unread-text: #5f584f;
+
+  /* Thông báo & lỗi */
+  --color-danger: #b84238;
+  --color-danger-hover: #96322a;
+  --color-danger-soft: #fbeae8;
+  --color-success: #2f6e44;
+  --color-success-soft: #e6f3ea;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+
+  /* Khoảng cách (Spacing) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* Bo góc (Border radius) */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Đổ bóng (Shadows) */
+  --shadow-sm: 0 2px 6px rgba(43, 41, 39, 0.05);
+  --shadow-md: 0 8px 20px rgba(43, 41, 39, 0.08);
+  --shadow-lg: 0 18px 40px rgba(43, 41, 39, 0.16);
+
+  /* Chiều rộng tối đa & hiệu ứng chuyển động */
+  --container-max: 1200px;
+  --transition-fast: 160ms ease;
+  --transition-normal: 240ms ease;
+}

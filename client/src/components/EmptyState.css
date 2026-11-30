@@ -1,0 +1,26 @@
+.empty-state {
+  text-align: center;
+  padding: 56px var(--space-5);
+  background-color: var(--color-bg-surface);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.empty-icon {
+  font-size: 2.6rem;
+}
+
+.empty-state h3 {
+  font-size: 1.25rem;
+}
+
+.empty-state p {
+  max-width: 440px;
+  color: var(--color-text-secondary);
+  font-size: 0.94rem;
+  margin-bottom: var(--space-2);
+}

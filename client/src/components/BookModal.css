@@ -1,0 +1,144 @@
+.book-modal {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-8);
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg-page);
+  color: var(--color-text-secondary);
+  font-size: 1.35rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close-btn:hover {
+  background-color: var(--color-bg-muted);
+  color: var(--color-text-main);
+}
+
+.book-modal-layout {
+  display: flex;
+  gap: var(--space-6);
+  align-items: flex-start;
+}
+
+.book-modal-cover-col {
+  flex-shrink: 0;
+}
+
+.book-modal-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.book-modal-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding-right: var(--space-8);
+}
+
+.book-modal-title {
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.book-modal-author {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+}
+
+.book-modal-rating .star-rating {
+  font-size: 1.25rem;
+}
+
+.book-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+  margin: var(--space-2) 0;
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--color-bg-page);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.book-meta-grid dt {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-text-muted);
+  margin-bottom: 2px;
+}
+
+.book-meta-grid dd {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text-main);
+  word-break: break-word;
+}
+
+.book-modal-notes h4 {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-1);
+}
+
+.book-modal-notes p {
+  font-size: 0.94rem;
+  color: var(--color-text-main);
+  white-space: pre-line;
+  background-color: var(--color-bg-page);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.book-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+@media (max-width: 640px) {
+  .book-modal {
+    padding: var(--space-5);
+  }
+
+  .book-modal-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .book-modal-info {
+    width: 100%;
+  }
+
+  .book-meta-grid {
+    grid-template-columns: 1fr;
+  }
+}

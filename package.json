@@ -1,0 +1,17 @@
+{
+  "name": "personal-library",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ứng dụng web quản lý Thư viện sách cá nhân",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "dev": "concurrently -n SERVER,CLIENT -c green,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start:lan": "npm run build && npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
